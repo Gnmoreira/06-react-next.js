@@ -2,9 +2,9 @@
 import { useRouter } from 'next/navigation';
 export default function PaginaMestra() {
     const router = useRouter();
-
+//usado para navegar entre as paginas
     const estiloDoBotao = "w-full py-3 my-3 rounded-lg text-white bg-blue-700";
-
+//classe css
     const handleNavigate = () => {
         const dado = {
             id: 123,

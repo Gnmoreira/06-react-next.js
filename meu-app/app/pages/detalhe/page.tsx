@@ -1,7 +1,7 @@
-'use client'; // Necessário para usar hooks do React/Next.js.
+'use client'; // deixa mais rapido porque usa carrega no navegador usando os hooks do react
 import { useSearchParams } from 'next/navigation';
 import { useRouter } from 'next/navigation';
-
+// searchparams and userouter sao hooks
 export default function PaginaDeDetalhe() {
     const searchParams = useSearchParams();
     const router = useRouter();

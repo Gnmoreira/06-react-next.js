@@ -1,6 +1,7 @@
 import "@/app/globals.css"
+// importa o css geral
 export default function RootLayout({ children }: {
-  
+   // define o layout raiz onde todo o conteudo das paginas vai ser rederizado
   children:
   React.ReactNode
 }) {
@@ -14,4 +15,5 @@ export default function RootLayout({ children }: {
       </body>
     </html>
   )
+   // children representa o coteudo das paginas que vao ser carregadas dentro do layout
 }
