@@ -16,6 +16,7 @@ export default function PaginaMestra() {
         // Observação: as rotas estão em `app/pages/...`, então o caminhoreal é
         // `/pages/detalhe`.
         router.push(`/pages/detalhe?id=${dado.id}&nome=${encodeURIComponent(dado.nome)}&preco=${dado.preco}`);
+        // o encodeURIcomponent serve para caso seja encontrado espaço ou characteres especiais que nao sao na tabela acii
     };
     return (
         <div className='p-4'>
